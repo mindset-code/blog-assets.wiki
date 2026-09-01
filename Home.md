@@ -10,7 +10,7 @@ permanente y sin coste. El artículo solo lleva la URL.
 
 El manual de uso —cómo se construye una URL, cómo se nombra un fichero— está en el
 [README](https://github.com/mindset-code/blog-assets#readme). Esta wiki cuenta el
-**porqué** de cada decisión: [[Decisiones de diseño]].
+**porqué** de cada decisión: [[Decisiones de diseño|Decisiones-de-diseno]].
 
 ---
 
